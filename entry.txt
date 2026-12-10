@@ -1,0 +1,1 @@
+Make each daily check-in reveal one piece of a seven-piece badge, pause rather than erase progress on a missed day, and mint the badge when the set completes, so every return visibly moves a mint closer.
